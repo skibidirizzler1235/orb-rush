@@ -376,7 +376,8 @@ def game_over():
     state = "over"
     gems = score // 25 + 10 * bosses_beaten
     save_data["gems"] += gems
-    save_data["best"] = max(save_data["best"], score)
+    if score > save_data["best"]:
+        save_data["best"] = score
 
 
 def hurt():
