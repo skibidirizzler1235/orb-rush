@@ -660,7 +660,7 @@ def draw_world():
 
     rectangle(0, 280, WIDTH, 40, "#11132f")
     text(str(score), -180, 268, 18, "#f1f2ff", "left")
-    text("♥ " * max(0, lives), 180, 268, 18, "#ff5a5f", "right")
+    text("Lives: " + str(max(0, lives)), 180, 268, 18, "#ff5a5f", "right")
     if combo > 1:
         text("Combo x" + str(combo), -180, 242, 12, "#ffd84a", "left")
     if warning_timer > 0 and warning_timer // 10 % 2:
