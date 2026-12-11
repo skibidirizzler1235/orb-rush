@@ -8,7 +8,7 @@ HEIGHT = 600
 STEP_MS = 30
 
 screen = turtle.Screen()
-screen.setup(width=480, height=720)
+screen.setup(480, 720)
 screen.setworldcoordinates(-WIDTH / 2, -HEIGHT / 2, WIDTH / 2, HEIGHT / 2)
 screen.title("Orb Rush - CodeHS Python")
 screen.bgcolor("#0b0c2e")
@@ -99,7 +99,7 @@ def text(message, x, y, size=13, color="#f1f2ff", align="center"):
     pen.penup()
     pen.goto(x, y)
     pen.color(color)
-    pen.write(message, align=align, font=("Arial", size, "bold"))
+    pen.write(message, False, align, ("Arial", size, "bold"))
 
 
 def polygon(points, fill, outline=None):
