@@ -10,7 +10,6 @@ STEP_MS = 30
 screen = turtle.Screen()
 screen.setup(480, 720)
 screen.setworldcoordinates(-WIDTH / 2, -HEIGHT / 2, WIDTH / 2, HEIGHT / 2)
-screen.title("Orb Rush - CodeHS Python")
 screen.bgcolor("#0b0c2e")
 screen.tracer(0, 0)
 
